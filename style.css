@@ -1,19 +1,16 @@
-/* Custom Styles for Landing Page */
-
 body {
     font-family: 'Inter', sans-serif;
     color: #000;
 }
 
-/* Color Variables */
 :root {
-    --bg-light-gray: #1a1d24; /* Dota Dark Slate */
-    --color-black: #bc2014; /* Dota Red for accents and shapes */
+    --bg-light-gray: #1a1d24; 
+    --color-black: #bc2014;
     --color-white: #e2e8f0;
 }
 
 body {
-    background-color: #0d1015; /* Deep Dota background */
+    background-color: #0d1015; 
     color: #f8f9fa;
 }
 
@@ -22,7 +19,6 @@ body {
     color: #f8f9fa;
 }
 
-/* Typography Utilities */
 .tracking-wide {
     letter-spacing: 0.1em;
 }
@@ -39,7 +35,6 @@ body {
     max-width: 800px;
 }
 
-/* Navbar */
 .navbar-brand {
     font-size: 1.5rem;
     letter-spacing: 0.05em;
@@ -50,7 +45,6 @@ body {
     margin: 0 10px;
 }
 
-/* Hero Section */
 .hero-section {
     min-height: 80vh;
 }
@@ -79,7 +73,6 @@ body {
     border-left: 100px solid transparent;
     border-right: 100px solid transparent;
     border-bottom: 170px solid transparent;
-    /* Creating hollow triangle effect */
     border-bottom-color: var(--color-black);
     top: 50%;
     right: -80px;
@@ -106,13 +99,11 @@ body {
     z-index: 3;
 }
 
-/* Publication Section */
 .publication-box {
     width: 150px;
     height: 40px;
 }
 
-/* Feature 1 Section */
 .bullet {
     width: 8px;
     height: 8px;
@@ -162,12 +153,10 @@ body {
     bottom: auto;
 }
 
-/* Feature 2 Section */
 .feature-image-placeholder {
     height: 400px;
 }
 
-/* Feature 3 Section */
 .profile-pic {
     width: 40px;
     height: 40px;
@@ -188,18 +177,15 @@ body {
     bottom: -30px;
 }
 
-/* Quote Section */
 .profile-pic-lg {
     width: 60px;
     height: 60px;
 }
 
-/* Features Grid Section */
 .grid-image {
     height: 250px;
 }
 
-/* Responsive Adjustments */
 @media (max-width: 991.98px) {
     .browser-mockup {
         height: 300px;
